@@ -25,7 +25,7 @@ with its states activated by gain of appropriate sound channel.
 
 Click on the image to see the Demo video.
 ## Screenshots:
-[![Demo Video](@Screenshots/v1.png))](https://www.youtube.com/watch?v=rnJw99caNug)
+[![Demo Video](@Screenshots/v1.png)](https://www.youtube.com/watch?v=rnJw99caNug)
 
 
 Tasks that need to be done: 
