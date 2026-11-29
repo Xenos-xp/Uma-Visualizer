@@ -24,7 +24,7 @@ Each of them is implemented like a state machine,
 with its states activated by gain of appropriate sound channel.
 
 ## Screenshots:
-![](@Screenshots/1.png)
+![](@Screenshots/v1.png)
 ![](@Screenshots/1.gif)
 
 
