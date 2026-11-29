@@ -23,11 +23,11 @@ Feel free to add your own umas or request them (I'll be free to add more startin
 Each of them is implemented like a state machine,
 with its states activated by gain of appropriate sound channel.
 
+Click on the image to see the Demo video.
 ## Screenshots:
-![](@Screenshots/v1.png)
-![](@Screenshots/1.gif)
+[![Demo Video](@Screenshots/v1.png))](https://www.youtube.com/watch?v=rnJw99caNug)
 
 
 Tasks that need to be done: 
-- Change the variables/names from Doki(s) to Uma(s)
-- Change the folders names from DokisJump/Dokis to UmasJump/Umas
+- Change the variables/names from Doki(s) to Uma(s) ⬛
+- Change the folders names from DokisJump/Dokis to UmasJump/Umas ⬛
