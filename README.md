@@ -29,6 +29,7 @@ Click on the image to see the Demo video.
 [![Demo Video](@Screenshots/v1.1.png)](https://www.youtube.com/watch?v=rnJw99caNug)
 
 Link to demo of V1: <a href="https://www.youtube.com/watch?v=rnJw99caNug">Demo V1</a>
+<br><br>
 Tasks that need to be done: 
-- Change the variables/names from Doki(s) to Uma(s) [DONE!]
-- Change the folders names from DokisJump/Dokis to UmasJump/Umas [DONE!]
+- Change the variables/names from Doki(s) to Uma(s) ✔️ [DONE!]
+- Change the folders names from DokisJump/Dokis to UmasJump/Umas ✔️ [DONE!]
